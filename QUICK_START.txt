@@ -1,0 +1,92 @@
+╔════════════════════════════════════════════════════════════╗
+║              🚀 ECOCYCLE - QUICK START GUIDE               ║
+╚════════════════════════════════════════════════════════════╝
+
+📌 FASTEST WAY TO RUN:
+════════════════════════════════════════════════════════════
+1. Make sure Docker Desktop is running
+2. Double-click: START_PROJECT.bat
+3. Wait 30-60 seconds
+4. Open browser: http://localhost:3000
+
+
+🔐 TEST ACCOUNTS:
+════════════════════════════════════════════════════════════
+Regular User:
+  Email: user1@example.com
+  Password: password123
+  
+Admin User:
+  Email: admin@ecocycle.com
+  Password: admin123
+
+
+🎯 KEY FEATURES TO DEMO:
+════════════════════════════════════════════════════════════
+✓ Login/Register System
+✓ User Dashboard with Stats
+✓ Schedule E-Waste Pickup
+✓ AI Image Classification
+✓ Rewards & Vouchers System
+✓ Admin Analytics Dashboard
+
+
+🌐 IMPORTANT URLS:
+════════════════════════════════════════════════════════════
+Frontend:  http://localhost:3000
+Backend:   http://localhost:8000
+API Docs:  http://localhost:8000/docs
+
+
+⚙️ USEFUL COMMANDS:
+════════════════════════════════════════════════════════════
+Start:    docker-compose up -d
+Stop:     docker-compose stop
+Restart:  docker-compose restart
+Logs:     docker-compose logs -f [service]
+Clean:    docker-compose down -v
+
+
+🛠️ IF SOMETHING BREAKS:
+════════════════════════════════════════════════════════════
+1. Restart everything:
+   docker-compose restart
+
+2. Clean restart:
+   docker-compose down
+   docker-compose up -d
+
+3. Re-seed database:
+   docker exec ecocycle-backend python seed_data.py
+
+
+📁 NAVIGATE TO PAGES:
+════════════════════════════════════════════════════════════
+Home:              http://localhost:3000
+Login:             http://localhost:3000/login
+Register:          http://localhost:3000/register
+Dashboard:         http://localhost:3000/dashboard
+Schedule Pickup:   http://localhost:3000/dashboard/pickup
+AI Classifier:     http://localhost:3000/dashboard/upload
+Rewards:           http://localhost:3000/dashboard/rewards
+Admin Panel:       http://localhost:3000/dashboard/admin
+
+
+💡 PRO TIPS:
+════════════════════════════════════════════════════════════
+• Use Chrome/Edge for best experience
+• Clear cache if login issues occur
+• Check Docker is running first
+• Wait for all services to be "healthy"
+• Use admin@ecocycle.com to see admin features
+
+
+📖 FULL GUIDE:
+════════════════════════════════════════════════════════════
+See: HOW_TO_RUN_COMPLETE_GUIDE.md
+
+
+═══════════════════════════════════════════════════════════
+            Ready to demo! Have fun! ♻️🌱
+═══════════════════════════════════════════════════════════
+
